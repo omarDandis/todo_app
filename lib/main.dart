@@ -33,8 +33,8 @@ class Task {
 }
 
 List allTasks = [
-  Task(title: "Omar Dandis", status: false),
-  Task(title: "Eyas Nofal", status: true),  
+  Task(title: "Omar Dandis", status: true),
+  Task(title: "Eyas Nofal", status: false),  
   Task(title: "Mohammad Zatter", status: true),
 ];
 
